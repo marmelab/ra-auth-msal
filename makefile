@@ -25,5 +25,5 @@ start-fake-api: ## Start the fake API
 start: ## Start the demo
 	@(trap 'kill 0' INT; ${MAKE} start-fake-api & ${MAKE} start-demo)
 
-publish: ## Publish the package
+publish: build-ra-auth-msal ## Publish the package
 	cd packages/ra-auth-msal && npm publish
