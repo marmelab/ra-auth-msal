@@ -1,5 +1,9 @@
 # Changelog
 
+## 4.0.1
+
+- Fix the 4.0.0 package, which was published without its `dist` build
+
 ## 4.0.0
 
 - Publish modern ESM and CommonJS package exports ([#22](https://github.com/marmelab/ra-auth-msal/pull/22)) ([pysnooLab](https://github.com/pysnooLab))
